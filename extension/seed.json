@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:08:59+08:00",
-  "lastSuccessAt": "2026-12-05T22:08:59+08:00",
-  "lastUsableUpdateAt": "2026-12-05T22:08:59+08:00",
+  "generatedAt": "2026-12-06T22:17:32+08:00",
+  "lastSuccessAt": "2026-12-06T22:17:32+08:00",
+  "lastUsableUpdateAt": "2026-12-06T22:17:32+08:00",
   "run": {
-    "startedAt": "2026-12-05T22:08:59+08:00",
-    "completedAt": "2026-12-05T22:08:59+08:00",
+    "startedAt": "2026-12-06T22:17:31+08:00",
+    "completedAt": "2026-12-06T22:17:32+08:00",
     "status": "success",
     "sourceCoverage": [
       {
         "source": "greenhouse:pingcap",
-        "attemptedAt": "2026-12-05T22:08:59+08:00",
+        "attemptedAt": "2026-12-06T22:17:31+08:00",
         "state": "ok",
         "readCount": 6,
         "chinaAiCount": 0
       },
       {
         "source": "greenhouse:mongodb",
-        "attemptedAt": "2026-12-05T22:08:59+08:00",
+        "attemptedAt": "2026-12-06T22:17:31+08:00",
         "state": "ok",
         "readCount": 432,
         "chinaAiCount": 5
       },
       {
         "source": "greenhouse:elastic",
-        "attemptedAt": "2026-12-05T22:08:59+08:00",
+        "attemptedAt": "2026-12-06T22:17:32+08:00",
         "state": "ok",
-        "readCount": 364,
+        "readCount": 366,
         "chinaAiCount": 0
       }
     ],
@@ -89,8 +89,8 @@
       "id": "5399321ae2841cf879359f23",
       "fingerprint": "126bb0df934dd5c3f8f9d94f53af3debd4ee178a86f7888fe7ade709ecdad617",
       "firstSeenAt": "2026-12-04T13:49:35+08:00",
-      "lastSeenAt": "2026-12-05T22:08:59+08:00",
-      "lastVerifiedAt": "2026-12-05T22:08:59+08:00",
+      "lastSeenAt": "2026-12-06T22:17:32+08:00",
+      "lastVerifiedAt": "2026-12-06T22:17:32+08:00",
       "status": "open",
       "missingCount": 0,
       "aliases": [
@@ -157,7 +157,7 @@
       "lastSeenAt": "2026-11-22T21:11:44+08:00",
       "lastVerifiedAt": "2026-11-22T21:11:44+08:00",
       "status": "suspected_expired",
-      "missingCount": 12,
+      "missingCount": 13,
       "aliases": [
         "https://www.mongodb.com/careers/job/?gh_jid=8352010"
       ],
@@ -218,7 +218,7 @@
       "lastSeenAt": "2026-11-05T21:00:30+08:00",
       "lastVerifiedAt": "2026-11-05T21:00:30+08:00",
       "status": "suspected_expired",
-      "missingCount": 28,
+      "missingCount": 29,
       "aliases": [
         "https://www.mongodb.com/careers/job/?gh_jid=8352010"
       ],
@@ -276,8 +276,8 @@
       "id": "e75e7cfa847556cb3ea69d22",
       "fingerprint": "f81029119cb6c82eea521efbf9a7aea780a841e38dd7785bf4e9466aab25cf81",
       "firstSeenAt": "2026-11-03T13:50:40+08:00",
-      "lastSeenAt": "2026-12-05T22:08:59+08:00",
-      "lastVerifiedAt": "2026-12-05T22:08:59+08:00",
+      "lastSeenAt": "2026-12-06T22:17:32+08:00",
+      "lastVerifiedAt": "2026-12-06T22:17:32+08:00",
       "status": "open",
       "missingCount": 0,
       "aliases": [
@@ -343,8 +343,8 @@
       "id": "5d8a5cb5feb98109890a1c74",
       "fingerprint": "4486e78a7f36c02ce13164fa2e5179b2da024023f16469d395cf7503e60a89db",
       "firstSeenAt": "2026-11-03T13:50:40+08:00",
-      "lastSeenAt": "2026-12-05T22:08:59+08:00",
-      "lastVerifiedAt": "2026-12-05T22:08:59+08:00",
+      "lastSeenAt": "2026-12-06T22:17:32+08:00",
+      "lastVerifiedAt": "2026-12-06T22:17:32+08:00",
       "status": "open",
       "missingCount": 0,
       "aliases": [
@@ -412,7 +412,7 @@
       "lastSeenAt": "2026-11-25T23:25:08+08:00",
       "lastVerifiedAt": "2026-11-25T23:25:08+08:00",
       "status": "suspected_expired",
-      "missingCount": 9,
+      "missingCount": 10,
       "aliases": [
         "https://www.mongodb.com/careers/job/",
         "https://www.mongodb.com/careers/job/?gh_jid=8141592"
@@ -477,8 +477,8 @@
       "id": "e345626bd31335fcbc3155ef",
       "fingerprint": "39b7afe2ce8f28b19565d48ff4f9ea6e756e638f639dd234ef11af723ef8f96e",
       "firstSeenAt": "2026-11-03T13:50:40+08:00",
-      "lastSeenAt": "2026-12-05T22:08:59+08:00",
-      "lastVerifiedAt": "2026-12-05T22:08:59+08:00",
+      "lastSeenAt": "2026-12-06T22:17:32+08:00",
+      "lastVerifiedAt": "2026-12-06T22:17:32+08:00",
       "status": "open",
       "missingCount": 0,
       "aliases": [
@@ -784,6 +784,18 @@
       "at": "2026-12-05T22:08:59+08:00",
       "id": "e345626bd31335fcbc3155ef",
       "type": "updated"
+    },
+    {
+      "date": "2026-12-06",
+      "at": "2026-12-06T22:17:32+08:00",
+      "id": "e345626bd31335fcbc3155ef",
+      "type": "updated"
+    },
+    {
+      "date": "2026-12-06",
+      "at": "2026-12-06T22:17:32+08:00",
+      "id": "e345626bd31335fcbc3155ef",
+      "type": "updated"
     }
   ],
   "summary": {
@@ -795,6 +807,6 @@
   "weekly": {
     "weekStart": "2026-11-30",
     "new": 1,
-    "updated": 6
+    "updated": 8
   }
 }
