@@ -1,27 +1,27 @@
 {
-  "startedAt": "2026-12-08T00:48:46+08:00",
-  "completedAt": "2026-12-08T00:48:47+08:00",
+  "startedAt": "2026-12-09T00:28:51+08:00",
+  "completedAt": "2026-12-09T00:28:51+08:00",
   "status": "success",
   "sourceCoverage": [
     {
       "source": "greenhouse:pingcap",
-      "attemptedAt": "2026-12-08T00:48:46+08:00",
+      "attemptedAt": "2026-12-09T00:28:51+08:00",
       "state": "ok",
-      "readCount": 9,
+      "readCount": 10,
       "chinaAiCount": 0
     },
     {
       "source": "greenhouse:mongodb",
-      "attemptedAt": "2026-12-08T00:48:46+08:00",
+      "attemptedAt": "2026-12-09T00:28:51+08:00",
       "state": "ok",
-      "readCount": 428,
+      "readCount": 434,
       "chinaAiCount": 5
     },
     {
       "source": "greenhouse:elastic",
-      "attemptedAt": "2026-12-08T00:48:46+08:00",
+      "attemptedAt": "2026-12-09T00:28:51+08:00",
       "state": "ok",
-      "readCount": 373,
+      "readCount": 362,
       "chinaAiCount": 0
     }
   ],
